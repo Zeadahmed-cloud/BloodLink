@@ -1,7 +1,15 @@
 {
   "build": {
     "development": {
+      "environment": "development",
       "developmentClient": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview": {
+      "environment": "preview",
       "distribution": "internal",
       "android": {
         "buildType": "apk"

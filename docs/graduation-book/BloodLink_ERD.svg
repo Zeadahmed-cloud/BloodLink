@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2832" height="1810" viewBox="0 0 2832 1810"><rect width="100%" height="100%" fill="white"/><text x="1200" y="82" text-anchor="middle" font-family="Arial" font-size="52" font-weight="700" fill="#123B4A">BloodLink Patient and Hospital Domain ERD</text>
+<rect x="94" y="180" width="507" height="260" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M112 180 H583 Q601 180 601 198 V242 H94 V198 Q94 180 112 180" fill="#123B4A"/><text x="347.5" y="222" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">user_profiles</text>
+<text x="114" y="293" font-family="Arial" font-size="29" fill="#18323A">PK id → auth.users</text>
+<text x="114" y="328" font-family="Arial" font-size="29" fill="#18323A">role, display_name</text>
+<text x="114" y="363" font-family="Arial" font-size="29" fill="#18323A">phone, blood_group</text>
+<rect x="1121" y="160" width="543" height="270" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M1139 160 H1646 Q1664 160 1664 178 V222 H1121 V178 Q1121 160 1139 160" fill="#123B4A"/><text x="1392.5" y="202" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">hospitals</text>
+<text x="1141" y="273" font-family="Arial" font-size="29" fill="#18323A">PK id</text>
+<text x="1141" y="308" font-family="Arial" font-size="29" fill="#18323A">license_number UNIQUE</text>
+<text x="1141" y="343" font-family="Arial" font-size="29" fill="#18323A">verification_status</text>
+<rect x="625" y="520" width="590" height="240" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M643 520 H1197 Q1215 520 1215 538 V582 H625 V538 Q625 520 643 520" fill="#123B4A"/><text x="920.0" y="562" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">hospital_staff_memberships</text>
+<text x="645" y="633" font-family="Arial" font-size="29" fill="#18323A">PK id; FK hospital_id</text>
+<text x="645" y="668" font-family="Arial" font-size="29" fill="#18323A">FK user_id; membership_status</text>
+<rect x="1687" y="530" width="708" height="260" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M1705 530 H2377 Q2395 530 2395 548 V592 H1687 V548 Q1687 530 1705 530" fill="#123B4A"/><text x="2041.0" y="572" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">hospital_verification_requests</text>
+<text x="1707" y="643" font-family="Arial" font-size="29" fill="#18323A">PK id; hospital_id UNIQUE</text>
+<text x="1707" y="678" font-family="Arial" font-size="29" fill="#18323A">FK submitted_by → profile</text>
+<text x="1707" y="713" font-family="Arial" font-size="29" fill="#18323A">status, reviewer_id</text>
+<rect x="1062" y="940" width="590" height="270" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M1080 940 H1634 Q1652 940 1652 958 V1002 H1062 V958 Q1062 940 1080 940" fill="#123B4A"/><text x="1357.0" y="982" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">blood_requests</text>
+<text x="1082" y="1053" font-family="Arial" font-size="29" fill="#18323A">PK id, reference_code UNIQUE</text>
+<text x="1082" y="1088" font-family="Arial" font-size="29" fill="#18323A">FK hospital_id</text>
+<text x="1082" y="1123" font-family="Arial" font-size="29" fill="#18323A">blood_group, units, status</text>
+<rect x="118" y="960" width="732" height="245" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M136 960 H832 Q850 960 850 978 V1022 H118 V978 Q118 960 136 960" fill="#123B4A"/><text x="484.0" y="1002" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">private.blood_request_owners</text>
+<text x="138" y="1073" font-family="Arial" font-size="29" fill="#18323A">PK/FK request_id</text>
+<text x="138" y="1108" font-family="Arial" font-size="29" fill="#18323A">FK patient_id → profile</text>
+<text x="138" y="1143" font-family="Arial" font-size="29" fill="#18323A">ownership mapping</text>
+<rect x="1782" y="940" width="649" height="245" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M1800 940 H2413 Q2431 940 2431 958 V1002 H1782 V958 Q1782 940 1800 940" fill="#123B4A"/><text x="2106.5" y="982" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">blood_request_details</text>
+<text x="1802" y="1053" font-family="Arial" font-size="29" fill="#18323A">PK/FK request_id</text>
+<text x="1802" y="1088" font-family="Arial" font-size="29" fill="#18323A">FK owner_id → profile</text>
+<text x="1802" y="1123" font-family="Arial" font-size="29" fill="#18323A">ward, notes</text>
+<rect x="71" y="1300" width="507" height="160" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M89 1300 H560 Q578 1300 578 1318 V1362 H71 V1318 Q71 1300 89 1300" fill="#123B4A"/><text x="324.5" y="1342" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">request_status_history</text>
+<text x="91" y="1413" font-family="Arial" font-size="29" fill="#18323A">FK request_id; status changes</text>
+<rect x="720" y="1300" width="507" height="160" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M738 1300 H1209 Q1227 1300 1227 1318 V1362 H720 V1318 Q720 1300 738 1300" fill="#123B4A"/><text x="973.5" y="1342" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">blood_inventory</text>
+<text x="740" y="1413" font-family="Arial" font-size="29" fill="#18323A">FK hospital_id; unique group</text>
+<rect x="1369" y="1300" width="637" height="160" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M1387 1300 H1988 Q2006 1300 2006 1318 V1362 H1369 V1318 Q1369 1300 1387 1300" fill="#123B4A"/><text x="1687.5" y="1342" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">inventory_reservations</text>
+<text x="1389" y="1413" font-family="Arial" font-size="29" fill="#18323A">FK inventory_id, request_id</text>
+<text x="1389" y="1448" font-family="Arial" font-size="29" fill="#18323A">one active/request</text>
+<rect x="2136" y="1300" width="590" height="160" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M2154 1300 H2708 Q2726 1300 2726 1318 V1362 H2136 V1318 Q2136 1300 2154 1300" fill="#123B4A"/><text x="2431.0" y="1342" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">inventory_transactions</text>
+<text x="2156" y="1413" font-family="Arial" font-size="29" fill="#18323A">FK inventory_id; reservation_id</text>
+<rect x="307" y="1540" width="826" height="180" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M325 1540 H1115 Q1133 1540 1133 1558 V1602 H307 V1558 Q307 1540 325 1540" fill="#123B4A"/><text x="720.0" y="1582" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">notifications</text>
+<text x="327" y="1653" font-family="Arial" font-size="29" fill="#18323A">FK user_id; optional request_id</text>
+<text x="327" y="1688" font-family="Arial" font-size="29" fill="#18323A">read_at; created_at</text>
+<rect x="1534" y="1540" width="1003" height="180" rx="18" fill="#F4F8F8" stroke="#0F766E" stroke-width="5"/><path d="M1552 1540 H2519 Q2537 1540 2537 1558 V1602 H1534 V1558 Q1534 1540 1552 1540" fill="#123B4A"/><text x="2035.5" y="1582" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="white">medical_report_metadata</text>
+<text x="1554" y="1653" font-family="Arial" font-size="29" fill="#18323A">FK owner_id; optional request_id</text>
+<text x="1554" y="1688" font-family="Arial" font-size="29" fill="#18323A">private storage reference; MIME; size</text>
+<line x1="1207.608695652174" y1="430.0" x2="1084.3478260869565" y2="520.0" stroke="#71888E" stroke-width="4"/>
+<line x1="573.030303030303" y1="440.0" x2="711.8181818181818" y2="520.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1632.3561643835617" y1="430.0" x2="1810.027397260274" y2="530.0" stroke="#71888E" stroke-width="4"/>
+<line x1="601.0" y1="362.39149689991143" x2="1687.0" y2="586.8379096545616" stroke="#71888E" stroke-width="4"/>
+<line x1="1386.3557692307693" y1="430.0" x2="1363.1442307692307" y2="940.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1062.0" y1="1077.5343642611683" x2="850.0" y2="1079.3556701030927" stroke="#71888E" stroke-width="4"/>
+<line x1="370.47087378640776" y1="440.0" x2="462.3543689320388" y2="960.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1652.0" y1="1070.0800533689126" x2="1782.0" y2="1067.9119412941961" stroke="#71888E" stroke-width="4"/>
+<line x1="601.0" y1="418.447271176805" x2="1820.1511627906975" y2="940.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1062.0" y1="1162.142857142857" x2="578.0" y2="1305.1162227602906" stroke="#71888E" stroke-width="4"/>
+<line x1="1340.3663594470047" y1="430.0" x2="1004.3940092165899" y2="1300.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1227.0" y1="1380.0" x2="1369.0" y2="1380.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1503.2868852459017" y1="1210.0" x2="1600.811475409836" y2="1300.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1227.0" y1="1380.0" x2="2136.0" y2="1380.0" stroke="#71888E" stroke-width="4"/>
+<line x1="2006.0" y1="1380.0" x2="2136.0" y2="1380.0" stroke="#71888E" stroke-width="4"/>
+<line x1="384.18560606060606" y1="440.0" x2="694.6022727272727" y2="1540.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1202.054054054054" y1="1210.0" x2="823.2972972972973" y2="1540.0" stroke="#71888E" stroke-width="4"/>
+<line x1="513.7424242424242" y1="440.0" x2="1920.409090909091" y2="1540.0" stroke="#71888E" stroke-width="4"/>
+<line x1="1522.0405405405406" y1="1210.0" x2="1925.472972972973" y2="1540.0" stroke="#71888E" stroke-width="4"/>
+</svg>

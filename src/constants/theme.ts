@@ -1,15 +1,19 @@
 export const colors = {
-  primary: '#005C55',
-  deepTeal: '#0F766E',
+  primary: '#0F766E',
+  deepTeal: '#115E59',
   blue: '#2563EB',
   background: '#F8FAFC',
   surface: '#FFFFFF',
-  text: '#0F172A',
-  muted: '#64748B',
-  border: '#E2E8F0',
+  text: '#131B2E',
+  muted: '#667085',
+  border: '#E8E9F4',
   emergency: '#DC2626',
-  softTeal: '#E6F4F1',
-  softBlue: '#EFF6FF',
+  softTeal: '#DDF8F5',
+  softBlue: '#F0F2FF',
+  paleLavender: '#E9ECFF',
+  softRed: '#FEE2E2',
+  success: '#0F766E',
+  amber: '#D97706',
 } as const;
 
 export const fontFamily = {
